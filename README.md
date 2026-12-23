@@ -4,7 +4,7 @@
 
 I ship reliability fixes into production agent frameworks — malformed-state hardening, stream recovery, dependency-resolution semantics — each with red-green regression tests. If your product runs on assistant-ui or a similar agent stack and you need it customized, integrated, or debugged at source level, I can deliver directly.
 
-**Hire me:** [hongpengxiao2@gmail.com](mailto:hongpengxiao2@gmail.com) · Upwork Direct Contracts welcome (email me and I'll send the contract link) · Guangzhou, remote worldwide
+**Hire me:** [hongpengxiao2@gmail.com](mailto:hongpengxiao2@gmail.com) · [Upwork — hire me via Direct Contract](https://www.upwork.com/freelancers/~01fce134d239104852) · Guangzhou, remote worldwide
 
 ## Live demos
 
