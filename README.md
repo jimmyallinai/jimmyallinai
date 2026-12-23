@@ -1,13 +1,22 @@
-# Jimmy
+# Jimmy — Agent Engineer for Hire
 
-Agent engineer — I build personal-agent infrastructure and fix reliability bugs in production agent frameworks.
+### Top contributor @ [assistant-ui](https://github.com/assistant-ui/assistant-ui) (13.7k★) · Available for custom AI chat UI, agent integration & production bug fixes
 
-**Focus:** agent engineering · eval & verification · context engineering · reliability under dirty data
+I ship reliability fixes into production agent frameworks — malformed-state hardening, stream recovery, dependency-resolution semantics — each with red-green regression tests. If your product runs on assistant-ui or a similar agent stack and you need it customized, integrated, or debugged at source level, I can deliver directly.
+
+**Hire me:** [jimmygmail999@gmail.com](mailto:jimmygmail999@gmail.com) · Upwork Direct Contracts welcome (email me and I'll send the contract link) · Guangzhou, remote worldwide
 
 ## Live demos
 
 - **[AI-Native B2B CRM](https://jimmyallinai.github.io/ai-native-b2b-crm-demo/)** — interactive demo: one source of truth for client facts, approval-gated client-facing actions, follow-up automation. ([repo](https://github.com/jimmyallinai/ai-native-b2b-crm-demo))
 - **[Cloud Browser Agent Hub](https://jimmyallinai.github.io/cloud-browser-agent-hub-demo/)** — interactive demo: autonomous cloud-browser agents with multi-agent operations and human approval gates. ([repo](https://github.com/jimmyallinai/cloud-browser-agent-hub-demo))
+
+## What I can build for you
+
+- Custom AI chat interfaces on assistant-ui: components, tool-call rendering, state handling under dirty data
+- Agent backend integration: ACP / LangGraph / LangChain runtimes wired into your product
+- Production bug fixes in open-source agent stacks, delivered as upstream-quality patches with tests
+- Eval & verification tooling for LLM endpoints (see llm-relay-verifier below)
 
 ## Projects
 
@@ -16,7 +25,7 @@ Agent engineer — I build personal-agent infrastructure and fix reliability bug
 
 ## Upstream contributions
 
-Merged reliability fixes in production agent frameworks and developer tools — failure modes that only show up under real workloads: malformed-state hardening, stream recovery, run-state consistency, dependency-resolution semantics, sandbox lifecycle. Every fix ships with red-green regression tests.
+Merged reliability fixes in production agent frameworks and developer tools — failure modes that only show up under real workloads.
 
 - **assistant-ui** (AI chat UI) — [cmdfold command-role classification](https://github.com/assistant-ui/assistant-ui/pull/11517) · [ACP malformed-state hardening](https://github.com/assistant-ui/assistant-ui/pull/11546) · [markdown math-closer tokenization](https://github.com/assistant-ui/assistant-ui/pull/11510)
 - **pipenv** (PyPA) — [disjoint platform pins in requirements markers](https://github.com/pypa/pipenv/pull/6952) · [protect packages selectable by combined dependency groups](https://github.com/pypa/pipenv/pull/6933)
@@ -26,5 +35,3 @@ Merged reliability fixes in production agent frameworks and developer tools — 
 - **harness-sdk** (AWS Strands) — [restrict GPT-6 models to supported reasoning efforts](https://github.com/strands-agents/harness-sdk/pull/6696)
 - **crewAI** — [treat non-UTF-8 token/cache files as unreadable](https://github.com/crewAIInc/crewAI/pull/10479)
 - **opencode** — [surface clipboard read errors on Ctrl+V](https://github.com/anomalyco/opencode/pull/61094)
-
-Guangzhou · Biopharmaceuticals background, building toward AI systems work.
