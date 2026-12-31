@@ -1,31 +1,20 @@
-# Jimmy — Agent Engineer for Hire
+# Jimmy — AI Agent & Full-Stack Engineer
 
-### Top contributor @ [assistant-ui](https://github.com/assistant-ui/assistant-ui) (13.7k★) · Available for custom AI chat UI, agent integration & production bug fixes
+### Top contributor @ [assistant-ui](https://github.com/assistant-ui/assistant-ui) (13.7k★) · Production Agent Infrastructure, Reliability & Full-Stack Delivery
 
-I ship reliability fixes into production agent frameworks — malformed-state hardening, stream recovery, dependency-resolution semantics — each with red-green regression tests. If your product runs on assistant-ui or a similar agent stack and you need it customized, integrated, or debugged at source level, I can deliver directly.
+I build deterministic execution layers around LLMs and ship reliability fixes into production agent frameworks — malformed-state hardening, durable recovery, policy gates, and red-green regression tests.
 
-**Hire me:** [hongpengxiao2@gmail.com](mailto:hongpengxiao2@gmail.com) · [Upwork — hire me via Direct Contract](https://www.upwork.com/freelancers/~01fce134d239104852) · Guangzhou, remote worldwide
+**Contact:** [hongpengxiao2@gmail.com](mailto:hongpengxiao2@gmail.com) · Guangzhou, China (remote worldwide)
 
-## Live demos
+## Featured Production Projects
 
-- **[AI-Native B2B CRM](https://jimmyallinai.github.io/ai-native-b2b-crm-demo/)** — interactive demo: one source of truth for client facts, approval-gated client-facing actions, follow-up automation. ([repo](https://github.com/jimmyallinai/ai-native-b2b-crm-demo))
-- **[Cloud Browser Agent Hub](https://jimmyallinai.github.io/cloud-browser-agent-hub-demo/)** — interactive demo: autonomous cloud-browser agents with multi-agent operations and human approval gates. ([repo](https://github.com/jimmyallinai/cloud-browser-agent-hub-demo))
+- **[RevPilot AI](https://github.com/jimmyallinai/revpilot-ai)** (`TypeScript · Fastify · React · SQLite WAL`) — Production AI Lead Follow-Up Engine for B2B agencies: `BEGIN IMMEDIATE` 12-concurrent zero-duplicate ingestion, Durable Outbox with asymmetric recovery (Resend `Idempotency-Key` vs. SMTP `UNCERTAIN` human-verification lock), HITL approval gate, instant inbound-reply sequence `CANCEL` circuit-breaker, SHA-256 hash-chained audit log, and built-in adversarial Eval suite.
+- **[LifeDB](https://github.com/jimmyallinai/lifedb)** (`Python · SQLite FTS5 · MCP`) — Local-first personal context-engineering infrastructure: multi-platform data ingestion, three-count reconciliation & cleaning gates (`exit 1` on drift), four-table physical separation, and a strict read-only (`?mode=ro`) MCP server.
+- **[llm-relay-verifier](https://github.com/jimmyallinai/llm-relay-verifier)** (`Python · Zero Dependencies`) — 10-dimension statistical LLM API relay auditor: detects silent model substitution, billing inflation, fake SSE streaming, and 5–15% mixed routing using JSD, RBF-MMD, sequential e-values ($\alpha \le 0.01$), and Holm-Bonferroni FWER control.
 
-## What I can build for you
+## Upstream Open-Source Contributions
 
-- Custom AI chat interfaces on assistant-ui: components, tool-call rendering, state handling under dirty data
-- Agent backend integration: ACP / LangGraph / LangChain runtimes wired into your product
-- Production bug fixes in open-source agent stacks, delivered as upstream-quality patches with tests
-- Eval & verification tooling for LLM endpoints (see llm-relay-verifier below)
-
-## Projects
-
-- **[LifeDB](https://github.com/jimmyallinai/lifedb)** — personal context-engineering infrastructure: multi-platform data ingestion, three-count reconciliation & cleaning gates, local SQLite + FTS5 storage, and a stateless read-only MCP layer that feeds agents accurate, private context.
-- **[llm-relay-verifier](https://github.com/jimmyallinai/llm-relay-verifier)** — zero-dependency LLM API relay auditor: multi-dimensional model fingerprinting, randomized anti-memorization quizzes, SSE stream verification, and token-billing reconciliation for OpenAI/Anthropic-compatible endpoints.
-
-## Upstream contributions
-
-Merged reliability fixes in production agent frameworks and developer tools — failure modes that only show up under real workloads.
+Merged reliability fixes in production agent frameworks and developer tools — failure modes that only show up under real workloads:
 
 - **assistant-ui** (AI chat UI) — [cmdfold command-role classification](https://github.com/assistant-ui/assistant-ui/pull/11517) · [ACP malformed-state hardening](https://github.com/assistant-ui/assistant-ui/pull/11546) · [markdown math-closer tokenization](https://github.com/assistant-ui/assistant-ui/pull/11510)
 - **pipenv** (PyPA) — [disjoint platform pins in requirements markers](https://github.com/pypa/pipenv/pull/6952) · [protect packages selectable by combined dependency groups](https://github.com/pypa/pipenv/pull/6933)
